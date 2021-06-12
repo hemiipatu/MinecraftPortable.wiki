@@ -1,0 +1,1 @@
+Run: curl https://raw.githubusercontent.com/hemiipatu/MinecraftPortable/master/start_minecraft.bat > start_minecraft.bat
