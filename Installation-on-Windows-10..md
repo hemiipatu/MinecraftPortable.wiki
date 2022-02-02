@@ -3,6 +3,8 @@ Before you download anything we suggest checking you have Windows 10 17063 or ne
 
 This will open a new window named _'system information'_. Presented in the right panel under _'item'_ you will find _'version'_ and next to this you will find the build version.
 
+Notes: _The script is confirmed working on Windows 10 (17063) and 11. Support for versions other than these will not be given._
+
 ## Create a directory for Minecraft [optional].
 Once you've confirmed you're on Windows 10 17063 or newer create a new directory _(folder)_ anywhere you want and open command prompt.
 
