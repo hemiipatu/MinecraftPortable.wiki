@@ -14,6 +14,6 @@ When ready, navigate to the directory where you want _start_minecraft.bat_ downl
 ## Download and run _start_minecraft.bat._
 Option 1 (cmd): In the same window where you ran the `cd` command enter; `curl https://raw.githubusercontent.com/hemiipatu/MinecraftPortable/master/start_minecraft.bat > start_minecraft.bat`
 
-Option 2 (ps1): In the same windows where you ran the `cd` command enter; `curl https://raw.githubusercontent.com/hemiipatu/MinecraftPortable/master/start_minecraft.ps1 > start_minecraft.ps1
+Option 2 (ps1): In the same windows where you ran the `cd` command enter; `curl https://raw.githubusercontent.com/hemiipatu/MinecraftPortable/master/start_minecraft.ps1 > start_minecraft.ps1`
 
 If you've done everything right you should see _'start_minecraft.bat'_ in the folder you created, simply click to run.
