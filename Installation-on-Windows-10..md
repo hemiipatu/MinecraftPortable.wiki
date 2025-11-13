@@ -12,6 +12,8 @@ Once you've confirmed you're on Windows 10 17063 or newer create a new directory
 When ready, navigate to the directory where you want _start_minecraft.bat_ downloaded by using the `cd` command as follows; `cd \path\to\your\directory`
 
 ## Download and run _start_minecraft.bat._
-In the same window where you ran the `cd` command enter; `curl https://raw.githubusercontent.com/hemiipatu/MinecraftPortable/master/start_minecraft.bat > start_minecraft.bat`
+Option 1 (cmd): In the same window where you ran the `cd` command enter; `curl https://raw.githubusercontent.com/hemiipatu/MinecraftPortable/master/start_minecraft.bat > start_minecraft.bat`
+
+Option 2 (ps1): In the same windows where you ran the `cd` command enter; `curl https://raw.githubusercontent.com/hemiipatu/MinecraftPortable/master/start_minecraft.ps1 > start_minecraft.ps1
 
 If you've done everything right you should see _'start_minecraft.bat'_ in the folder you created, simply click to run.
