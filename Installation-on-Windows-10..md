@@ -16,4 +16,4 @@ Option 1 (cmd): In the same window where you ran the `cd` command enter; `curl h
 
 Option 2 (ps1): In the same windows where you ran the `cd` command enter; `curl https://raw.githubusercontent.com/hemiipatu/MinecraftPortable/master/start_minecraft.ps1 > start_minecraft.ps1`
 
-If you've done everything right you should see _'start_minecraft.bat'_ in the folder you created, simply click to run.
+Depending on the option chosen above you should see _'start_minecraft.bat'_ or _'start_minecraft.ps1'_ in the folder you created. Run the file and the download, installation, and setup of the portable Minecraft environment will begin - once complete. The game will start.
